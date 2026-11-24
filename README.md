@@ -1,3 +1,5 @@
+> **This project moved to [ai-data-science-portfolio/plant-disease-classification](https://github.com/zelihaguven/ai-data-science-portfolio/tree/main/plant-disease-classification).** This repository is archived and read-only. New work happens in the new location, which keeps the full commit history.
+
 # Plant Disease Classification & Generalization Analysis
 
 An end-to-end Deep Learning project for image-based plant disease classification using **EfficientNetB0**, transfer learning, two-phase fine-tuning, and cross-dataset generalization testing.
